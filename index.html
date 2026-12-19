@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI / ML &amp; Cloud Engineering Portfolio</title>
+  <meta
+    name="description"
+    content="Futuristic AI/ML, Computer Vision, NLP, LLM, Data Science, and Cloud Security portfolio showcasing curated projects from real notebooks and Python implementations."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-grid" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="glow-orb glow-orb--cyan" aria-hidden="true"></div>
+  <div class="glow-orb glow-orb--violet" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#top">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__text" id="brand-name">NEURAL<span class="accent-cyan">//</span>FOLIO</span>
+      </a>
+
+      <button
+        class="nav__toggle"
+        id="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#pipeline">Pipeline</a></li>
+        <li><a href="#lab">Interactive Lab</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#contact" class="nav__cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <canvas id="neural-canvas" class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="status-pill">
+            <span class="status-pill__pulse" aria-hidden="true"></span>
+            <span>SYSTEM ONLINE &middot; <span id="hero-role">AI / ML &amp; CLOUD ENGINEER</span></span>
+          </div>
+
+          <h1 class="hero__title">
+            Building <span class="gradient-text">Vision Models</span>,<br />
+            NLP Pipelines &amp; <span class="accent-cyan">Cloud</span> Systems.
+          </h1>
+
+          <p class="hero__subtitle" id="hero-summary">
+            A curated engineering portfolio generated directly from active Deep Learning,
+            Computer Vision, Transformer/LLM, Statistical Modeling, and Cloud Security projects
+            — featuring verified training curves, interactive model architectures, and live
+            pipeline inspectors.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">Explore Projects</a>
+            <a href="#pipeline" class="btn btn--ghost">Inspect ResNet50 Pipeline</a>
+          </div>
+        </div>
+
+        <aside class="telemetry-card hud-card" aria-label="Portfolio Metrics">
+          <div class="telemetry-card__header">
+            <span class="mono-label">LIVE_METRICS // VERIFIED</span>
+            <span class="badge badge--emerald">SOURCE-BACKED</span>
+          </div>
+          <div class="kpi-grid">
+            <div class="kpi">
+              <div class="kpi__value accent-cyan" data-count="97.5" data-suffix="%">0%</div>
+              <div class="kpi__label">Best CNN Test Accuracy</div>
+              <div class="kpi__meta">Cars vs. Roads (Ep 21)</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi__value accent-violet" data-count="0.958" data-decimals="3">0</div>
+              <div class="kpi__label">Regression R² Score</div>
+              <div class="kpi__meta">DAV_3 Statistical Fit</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi__value accent-magenta" data-count="8">0</div>
+              <div class="kpi__label">Curated Projects</div>
+              <div class="kpi__meta">Noise &amp; stubs filtered</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi__value accent-emerald" data-count="5">0</div>
+              <div class="kpi__label">Model Families</div>
+              <div class="kpi__meta">ResNet &middot; VGG &middot; CNN &middot; BERT &middot; KMeans</div>
+            </div>
+          </div>
+          <div class="telemetry-card__footer">
+            <span class="mono-dim">ORIGIN</span>
+            <span class="mono-val">F:\projects &rarr; Curated Snapshot</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Verified Benchmark -->
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">01 // VERIFIED BENCHMARK</span>
+          <h2 class="section-title">Cars vs. Roads CNN &mdash; Training Telemetry</h2>
+          <p class="section-desc">
+            Real 21-epoch Keras training history extracted directly from
+            <code>Copy of ComputerVision3.ipynb</code>. Hover across the chart to inspect exact
+            training vs. validation metrics at every epoch.
+          </p>
+        </div>
+
+        <div class="featured-grid">
+          <div class="hud-card chart-panel">
+            <div class="panel-bar">
+              <div>
+                <span class="mono-label">KERAS // SEQUENTIAL CNN</span>
+                <h3 class="panel-title">Convergence Curve (Epochs 1&ndash;21)</h3>
+              </div>
+              <div class="segmented" role="tablist" aria-label="Chart metric toggle">
+                <button
+                  class="segmented__btn is-active"
+                  type="button"
+                  role="tab"
+                  aria-selected="true"
+                  data-metric="accuracy"
+                >
+                  Accuracy
+                </button>
+                <button
+                  class="segmented__btn"
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  data-metric="loss"
+                >
+                  Loss
+                </button>
+              </div>
+            </div>
+
+            <div class="chart-wrap">
+              <svg id="training-chart" class="chart-svg" viewBox="0 0 680 300" role="img" aria-label="21-epoch CNN training and validation curve"></svg>
+              <div id="chart-tooltip" class="chart-tooltip" hidden></div>
+            </div>
+
+            <div class="chart-legend">
+              <span class="legend-item"><i class="swatch swatch--cyan"></i>Training</span>
+              <span class="legend-item"><i class="swatch swatch--magenta"></i>Validation</span>
+              <span class="legend-item legend-item--right mono-dim">77 steps/epoch &middot; ~700&ndash;1000ms/epoch</span>
+            </div>
+          </div>
+
+          <div class="hud-card summary-panel">
+            <span class="mono-label">RUN PROGRESSION</span>
+            <h3 class="panel-title">Model Iteration Highlights</h3>
+            <p class="summary-copy">
+              Iterative experiments across notebook runs show steady accuracy gains from baseline
+              training to the full 21-epoch CNN evaluation.
+            </p>
+
+            <div class="run-list">
+              <div class="run-row">
+                <div>
+                  <div class="run-row__name">Baseline Run (2 epochs)</div>
+                  <div class="run-row__sub">Initial validation check</div>
+                </div>
+                <span class="run-row__score">87.5%</span>
+              </div>
+              <div class="run-row">
+                <div>
+                  <div class="run-row__name">Tuned 5-Epoch Run</div>
+                  <div class="run-row__sub">ComputerVision3 (1).ipynb</div>
+                </div>
+                <span class="run-row__score accent-violet">94.6%</span>
+              </div>
+              <div class="run-row run-row--best">
+                <div>
+                  <div class="run-row__name">21-Epoch Final Evaluation</div>
+                  <div class="run-row__sub">Peak val_acc 96.35% &middot; val_loss 0.105</div>
+                </div>
+                <span class="run-row__score accent-cyan">97.5%</span>
+              </div>
+            </div>
+
+            <div class="mini-tags">
+              <span class="tag">TensorFlow / Keras</span>
+              <span class="tag">Binary Vision</span>
+              <span class="tag">Overfitting Monitor</span>
+              <span class="tag">Cats vs. Dogs Ready</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Project: CVV Interactive Architecture Explorer -->
+    <section class="section" id="pipeline">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">02 // OPEN PROJECT FOCUS</span>
+          <h2 class="section-title">CVV &mdash; Vehicle Image Classifier Architecture</h2>
+          <p class="section-desc">
+            Centered on your active notebook <code>F:\projects\CVV\code1.ipynb</code> plus the
+            companion multi-architecture experiments in <code>Untitled0.ipynb</code> and
+            <code>project 01.ipynb</code>. Switch models or click any pipeline node to inspect its
+            exact configuration.
+          </p>
+        </div>
+
+        <div class="hud-card pipeline-panel">
+          <div class="pipeline-topbar">
+            <div class="arch-tabs" role="tablist" aria-label="Architecture selector">
+              <button class="arch-tab is-active" type="button" role="tab" aria-selected="true" data-arch="resnet50">
+                ResNet50 (code1.ipynb)
+              </button>
+              <button class="arch-tab" type="button" role="tab" aria-selected="false" data-arch="vgg16">
+                VGG16 (project 01.ipynb)
+              </button>
+              <button class="arch-tab" type="button" role="tab" aria-selected="false" data-arch="alexnet">
+                AlexNet-Style CNN
+              </button>
+              <button class="arch-tab" type="button" role="tab" aria-selected="false" data-arch="mlp">
+                MLP Baseline
+              </button>
+            </div>
+            <span class="badge badge--amber" id="arch-status">PIPELINE READY &middot; ENV PENDING</span>
+          </div>
+
+          <div class="pipeline-flow" id="pipeline-flow" aria-label="Interactive model layers"></div>
+
+          <div class="pipeline-inspector" id="pipeline-inspector">
+            <div class="inspector-main">
+              <div class="mono-label" id="inspector-stage">STAGE 01 // INPUT</div>
+              <h3 class="inspector-title" id="inspector-title">Select a layer node above</h3>
+              <p class="inspector-desc" id="inspector-desc">
+                Click any stage in the flow diagram to inspect tensor shapes, hyperparameters,
+                freezing strategy, and augmentation settings pulled directly from the notebook code.
+              </p>
+            </div>
+            <pre class="code-box"><code id="inspector-code">// Layer snippet loads here</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive AI & Cloud Lab -->
+    <section class="section" id="lab">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">03 // INTERACTIVE LAB</span>
+          <h2 class="section-title">Transformer NLP &amp; Cloud Threat Analytics</h2>
+          <p class="section-desc">
+            Explore real HuggingFace pipeline outputs from <code>Copy of LLM_Applications.ipynb</code>
+            alongside insider threat case distributions from
+            <code>Visualization of Insider Threat Cases.py</code>.
+          </p>
+        </div>
+
+        <div class="lab-grid">
+          <!-- NLP Inspector -->
+          <div class="hud-card lab-card">
+            <div class="panel-bar">
+              <div>
+                <span class="mono-label">HUGGINGFACE // TRANSFORMERS</span>
+                <h3 class="panel-title">Multi-Task NLP Inspector</h3>
+              </div>
+              <span class="badge badge--violet">4 PIPELINES</span>
+            </div>
+
+            <div class="nlp-tabs" role="tablist" aria-label="NLP task selector">
+              <button class="nlp-tab is-active" type="button" role="tab" aria-selected="true" data-task="sentiment">Sentiment</button>
+              <button class="nlp-tab" type="button" role="tab" aria-selected="false" data-task="ner">NER</button>
+              <button class="nlp-tab" type="button" role="tab" aria-selected="false" data-task="qa">Q&amp;A</button>
+              <button class="nlp-tab" type="button" role="tab" aria-selected="false" data-task="summary">Summarize</button>
+            </div>
+
+            <div class="nlp-body" id="nlp-body"></div>
+          </div>
+
+          <!-- Cloud Insider Threat Chart -->
+          <div class="hud-card lab-card">
+            <div class="panel-bar">
+              <div>
+                <span class="mono-label">CLOUD SECURITY // MATPLOTLIB</span>
+                <h3 class="panel-title">Insider Threat Cases (n = 100)</h3>
+              </div>
+              <div class="segmented" role="tablist" aria-label="Threat chart view">
+                <button class="segmented__btn is-active" type="button" role="tab" aria-selected="true" data-threat-view="bar">Bar</button>
+                <button class="segmented__btn" type="button" role="tab" aria-selected="false" data-threat-view="donut">Donut</button>
+              </div>
+            </div>
+
+            <div id="threat-viz" class="threat-viz"></div>
+            <div class="threat-footer mono-dim">
+              Source: <code>F:\projects\cloud\Visualization of Insider Threat Cases.py</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Projects Archive -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">04 // CURATED ARCHIVE</span>
+          <h2 class="section-title">High-Value Projects</h2>
+          <p class="section-desc">
+            Every card maps to real code or notebooks in <code>F:\projects</code>. Empty folders,
+            duplicate copies, and introductory Python bootcamp drills were excluded to keep the
+            signal sharp.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by domain">
+          <button class="filter-pill is-active" type="button" data-filter="all">All (8)</button>
+          <button class="filter-pill" type="button" data-filter="cv">Computer Vision</button>
+          <button class="filter-pill" type="button" data-filter="nlp">NLP &amp; LLMs</button>
+          <button class="filter-pill" type="button" data-filter="ds">Data Science &amp; ML</button>
+          <button class="filter-pill" type="button" data-filter="cloud">Cloud Security</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Tech Stack & Curation -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">05 // CAPABILITIES</span>
+          <h2 class="section-title">Technical Matrix &amp; Curation Log</h2>
+        </div>
+
+        <div class="stack-grid">
+          <div class="hud-card stack-card">
+            <span class="mono-label accent-cyan">01 // COMPUTER VISION</span>
+            <h3>Deep Learning &amp; Imaging</h3>
+            <ul class="stack-list">
+              <li>TensorFlow / Keras &middot; ResNet50 &amp; VGG16</li>
+              <li>Custom CNNs, AlexNet-style &amp; MLP Baselines</li>
+              <li>OpenCV, PIL &amp; 2D Convolution Kernels</li>
+              <li>ImageDataGenerator Augmentation &amp; RLE</li>
+            </ul>
+          </div>
+
+          <div class="hud-card stack-card">
+            <span class="mono-label accent-violet">02 // NLP &amp; GENERATIVE AI</span>
+            <h3>LLMs &amp; Language Pipelines</h3>
+            <ul class="stack-list">
+              <li>OpenAI API (GPT-3.5, DALL&middot;E 3, Vision)</li>
+              <li>HuggingFace Transformers (BERT / DistilBERT)</li>
+              <li>Sentiment, NER, QA, Summarization &amp; Gen</li>
+              <li>spaCy, NLTK &amp; CountVectorizer BoW</li>
+            </ul>
+          </div>
+
+          <div class="hud-card stack-card">
+            <span class="mono-label accent-emerald">03 // DATA SCIENCE</span>
+            <h3>Modeling &amp; Analytics</h3>
+            <ul class="stack-list">
+              <li>Linear &amp; Logistic Regression (R² = 0.958)</li>
+              <li>Time-Series Trend, Seasonality &amp; Fourier</li>
+              <li>K-Means Clustering &amp; Elbow Method (WCSS)</li>
+              <li>PCA Dimensionality Reduction &amp; EDA</li>
+            </ul>
+          </div>
+
+          <div class="hud-card stack-card">
+            <span class="mono-label accent-magenta">04 // CLOUD &amp; SECURITY</span>
+            <h3>Security Analytics</h3>
+            <ul class="stack-list">
+              <li>Insider Threat Categorization &amp; Viz</li>
+              <li>Matplotlib Bar &amp; Distribution Charts</li>
+              <li>Virtualization &amp; Cloud Storage Foundations</li>
+              <li>API Credential Hygiene Awareness</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hud-card curation-note">
+          <div>
+            <span class="mono-label">CURATION SUMMARY</span>
+            <p>
+              <strong>Excluded as low-value:</strong> empty <code>cloud-security-project/</code>
+              placeholder files (0 bytes), empty <code>car_dataset-master/</code> directory,
+              duplicate <code>(1)</code> notebook copies, intro Python syntax bootcamp drills, and
+              static Word/PowerPoint lecture notes.
+            </p>
+          </div>
+          <span class="badge badge--emerald">SIGNAL &gt; NOISE</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--tight" id="contact">
+      <div class="container">
+        <div class="hud-card contact-card">
+          <div>
+            <span class="section-kicker">06 // CONNECT</span>
+            <h2 class="contact-title">Ready to Collaborate on AI &amp; Cloud Builds</h2>
+            <p class="section-desc">
+              Customize your name, role, email, GitHub, and LinkedIn in one config block at the top
+              of <code>app.js</code>.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <button type="button" class="btn btn--primary" id="copy-email-btn">
+              Copy Email
+            </button>
+            <a class="btn btn--ghost" id="github-link" href="#contact">GitHub Profile</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="mono-dim">&copy; <span id="year"></span> <span id="footer-name">AI / ML Portfolio</span> &middot; Built with pure HTML, CSS &amp; JS.</span>
+      <a href="#top" class="mono-link">BACK_TO_TOP &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog hud-card">
+      <button class="modal__close" type="button" data-close-modal aria-label="Close project details">&times;</button>
+      <div class="modal__head">
+        <span class="mono-label" id="modal-category"></span>
+        <span class="badge" id="modal-status"></span>
+      </div>
+      <h2 class="modal__title" id="modal-title"></h2>
+      <p class="modal__source mono-dim" id="modal-source"></p>
+      <p class="modal__summary" id="modal-summary"></p>
+
+      <div class="modal__metrics" id="modal-metrics"></div>
+
+      <h3 class="modal__subhead">Key Highlights</h3>
+      <ul class="modal__list" id="modal-highlights"></ul>
+
+      <h3 class="modal__subhead">Tech Stack</h3>
+      <div class="mini-tags" id="modal-tags"></div>
+
+      <h3 class="modal__subhead">Source Snippet</h3>
+      <pre class="code-box"><code id="modal-code"></code></pre>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
